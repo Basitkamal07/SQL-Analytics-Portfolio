@@ -6,7 +6,7 @@ A collection of SQL-based data analytics projects by **Basit Kamal**, focusing o
 
 | Project | Focus | Tools |
 | --- | --- | --- |
-| [IPL / RCB Performance Analysis](IPL-RCB-SQL-Analysis/) | Historical team and player performance, venue analysis, year-over-year KPIs and player-selection strategy | MySQL, joins, CTEs, window functions, aggregations |
+| [IPL / RCB Performance Analysis](IPL-RCB-SQL-Analysis/README.md) | Historical team and player performance, venue analysis, year-over-year KPIs and player-selection strategy | MySQL, joins, CTEs, window functions, aggregations |
 
 ## Skills demonstrated
 
